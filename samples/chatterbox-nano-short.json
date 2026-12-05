@@ -1,0 +1,25 @@
+{
+  "text": "Diagnostics complete. All forty-two tests passed.",
+  "median": {
+    "first_s": 5.362,
+    "total_s": 5.362,
+    "audio_s": 4.32
+  },
+  "runs": [
+    {
+      "first_s": 5.592470499999763,
+      "total_s": 5.5924824999965494,
+      "audio_s": 4.32
+    },
+    {
+      "first_s": 5.216760699997394,
+      "total_s": 5.2167728999993415,
+      "audio_s": 4.32
+    },
+    {
+      "first_s": 5.362385699998413,
+      "total_s": 5.362398499997653,
+      "audio_s": 4.32
+    }
+  ]
+}

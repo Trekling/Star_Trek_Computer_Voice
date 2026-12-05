@@ -1,0 +1,25 @@
+{
+  "text": "Analysis complete. The update is installed, and all forty-two tests passed. The local service is listening on port eight thousand eight hundred and seventy-six. If the service is unavailable, the terminal will continue to display complete responses. One item remains open. Restart the terminal to activate the new configuration.",
+  "median": {
+    "first_s": 0.501,
+    "total_s": 11.77,
+    "audio_s": 20.16
+  },
+  "runs": [
+    {
+      "first_s": 0.500586399983149,
+      "total_s": 11.841796399996383,
+      "audio_s": 20.16
+    },
+    {
+      "first_s": 0.48441999999340624,
+      "total_s": 11.770172599994112,
+      "audio_s": 20.16
+    },
+    {
+      "first_s": 0.5024939000140876,
+      "total_s": 11.748701400007121,
+      "audio_s": 20.16
+    }
+  ]
+}
