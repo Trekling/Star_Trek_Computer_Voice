@@ -159,6 +159,10 @@ ENV/
 env.bak/
 venv.bak/
 
+# Local TTS installation
+/.tts-environments/
+/.model-cache/
+
 # Conda environments
 conda-meta/
 
