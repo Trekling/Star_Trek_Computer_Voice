@@ -1,0 +1,6 @@
+name: star-trek-voice
+version: 1.0.0
+description: Speak finished Hermes Desktop replies in English through the local Star Trek voice server.
+kind: standalone
+provides_hooks: [post_llm_call, on_session_end]
+tags: [voice, windows]

@@ -4,6 +4,8 @@ Lass dir fertige Antworten aus dem Codex-Terminal kurz auf Englisch im Stil des 
 
 [Englische Hörprobe anhören](samples/server-comparison/faster-qwen-1.7b-xvector-long.wav)
 
+Für Hermes Desktop gibt es eine [eigene Einrichtung](HERMES-SETUP.md) mit demselben lokalen Sprachserver.
+
 ## Einmal einrichten
 
 Du brauchst einen Windows-Rechner mit CUDA-fähiger NVIDIA-GPU, eine Python-Installation und das Codex-CLI mit aktiver Anmeldung. Die [Einrichtungsanleitung](CODEX-SETUP.md) führt dich durch die Installation des Sprachservers und die Freigabe des Sprachprofils. Das Setup erstellt die Python-Umgebung automatisch.
